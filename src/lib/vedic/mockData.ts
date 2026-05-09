@@ -1,15 +1,15 @@
 import type { BirthData, PlanetPosition, VedicChartData, VedicHouse } from './types';
 
 export const DEFAULT_BIRTH_DATA: BirthData = {
-  name: 'WATER',
-  date: '1981-03-23',
-  time: '13:12',
-  city: 'Taipei',
-  countryCode: 'TW',
-  latitude: 25.033,
-  longitude: 121.5654,
-  timezone: 8,
-  timeZoneId: 'Asia/Taipei',
+  name: '',
+  date: '',
+  time: '',
+  city: '',
+  countryCode: '',
+  latitude: 0,
+  longitude: 0,
+  timezone: 0,
+  timeZoneId: '',
   gender: 'male',
 };
 
